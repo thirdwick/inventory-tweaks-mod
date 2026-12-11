@@ -1,0 +1,15 @@
+[
+  {
+    "modid": "tarotinventorytweaks",
+    "name": "Inventory Tweaks",
+    "description": "Client-side inventory and HUD quality-of-life features for Minecraft 1.8.9.",
+    "version": "1.0.0",
+    "mcversion": "1.8.9",
+    "authorList": [
+      "Tarot"
+    ],
+    "dependencies": [
+      "required-after:oneconfig"
+    ]
+  }
+]

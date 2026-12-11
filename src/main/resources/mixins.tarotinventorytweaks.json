@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.7.11",
+  "compatibilityLevel": "JAVA_8",
+  "package": "com.thirdwick.inventorytweaks.mixin",
+  "refmap": "mixins.tarotinventorytweaks.refmap.json",
+  "client": [
+    "RenderItemMixin",
+    "GuiContainerMixin",
+    "GuiScreenMixin",
+    "GuiScreenAccessor",
+    "GuiContainerAccessor",
+    "GuiIngameMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
